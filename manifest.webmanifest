@@ -1,0 +1,23 @@
+{
+  "name": "REWATER",
+  "short_name": "REWATER",
+  "description": "On donne une nouvelle vie à l’eau — démonstration de supervision : ESP32 simulé, capteurs, lots et qualité laboratoire",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#0A1284",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
